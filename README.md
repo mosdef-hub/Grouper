@@ -25,7 +25,7 @@
     <a href="https://github.com/mosdef-hub/Grouper"><strong>Explore the docs »</strong></a>
     <br />
     <br />
-    <a href="https://github.com/mosdef-hub/Grouper">View Demo</a>
+    <a href="https://kierannp.github.io/grouper-demo/">View Demo</a>
     ·
     <a href="https://github.com/mosdef-hub/Grouper/issues">Report Bug</a>
     ·
@@ -64,6 +64,8 @@
 ## About The Project
 
 The fundamental data structure behind this package is based on a port graph, look [here](https://doi.org/10.1017/S0960129518000270) for an excellent description of the data structure.
+
+Want to try Grouper without installing anything? The [interactive web demo](https://kierannp.github.io/grouper-demo/) lets you fragment a SMILES string into a group graph (UNIFAC, Joback or SAFT-γ Mie), enumerate the chemical space for a set of groups, draw random samples, and pick a position on a molecule to see every group that could sit there instead. Results download as CSV, SDF or Grouper JSON.
 
 
 <!-- GETTING STARTED -->
